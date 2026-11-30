@@ -11,7 +11,7 @@ public class EmployeesController : Controller
     public EmployeesController(ApplicationDbContext context)
     {
         _context = context;
-    }
+    } 
 
     // GET: EMPLOYEES
     public async Task<IActionResult> Index()    

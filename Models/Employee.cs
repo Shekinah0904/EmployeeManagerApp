@@ -2,7 +2,7 @@
 
 namespace EmployeeManagerApp2.Models
 {
-    public class Employee
+    public class Employee 
     {
         public int Id { get; set; }
 
