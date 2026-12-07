@@ -11,7 +11,7 @@ public class EmployeesController : Controller
     public EmployeesController(ApplicationDbContext context)
     {
         _context = context;
-    }
+    } 
 
     // GET: EMPLOYEES
     public async Task<IActionResult> Index()    
@@ -48,7 +48,7 @@ public class EmployeesController : Controller
     // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Create([Bind("Id,FullName,Department,Salary")] Employee employee)
+    public async Task<IActionResult> Create([Bind("Id,FullName,Department,Salary")] Employees employee)
     {
         if (ModelState.IsValid)
         {
@@ -80,7 +80,7 @@ public class EmployeesController : Controller
     // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Edit(int? id, [Bind("Id,FullName,Department,Salary")] Employee employee)
+    public async Task<IActionResult> Edit(int? id, [Bind("Id,FullName,Department,Salary")] Employees employee)
     {
         if (id != employee.Id)
         {
