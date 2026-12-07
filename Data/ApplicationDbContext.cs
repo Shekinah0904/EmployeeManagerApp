@@ -9,7 +9,7 @@ namespace EmployeeManagerApp2.Data
             : base(options)
         {
         }
-        public DbSet<Employee> Employees { get; set; }
+        public DbSet<Employees> Employees { get; set; }
     
     }
 } 

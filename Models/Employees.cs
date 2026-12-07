@@ -2,7 +2,7 @@
 
 namespace EmployeeManagerApp2.Models
 {
-    public class Employee 
+    public class Employees 
     {
         public int Id { get; set; }
 
@@ -15,5 +15,15 @@ namespace EmployeeManagerApp2.Models
 
         [Range(1, 1000000)]
         public decimal Salary { get; set; }
+
+        public decimal CalculateAnnualBonus()
+        {
+            if (Salary < 0)
+            {
+                throw new ArgumentException("Salary cannot be negative.");
+            }
+            return Salary * 0.15m; // 15% of the salary as annual bonus
+        }
+
     }
 }
